@@ -2,7 +2,7 @@
   "name": "amplpy",
   "package": "amplpy",
   "version": "1.0.0",
-  "title": "مكتبة amplpy — مكتبة amplpy للغة APL للغة APL",
+  "title": "مكتبة amplpy للغة APL",
   "description": "مكتبة amplpy للغة APL. كلمات عربية للغة APL تلف حزمة amplpy.",
   "entry": "amplpy_funcs.py",
   "license": "PSF-2.0",
