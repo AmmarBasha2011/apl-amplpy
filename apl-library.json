@@ -1,20 +1,20 @@
 {
-  "name": "amplpy",
-  "package": "amplpy",
-  "version": "1.0.0",
-  "title": "مكتبة amplpy للغة APL",
-  "description": "مكتبة amplpy للغة APL. كلمات عربية للغة APL تلف حزمة amplpy.",
-  "entry": "amplpy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "amplpy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "amplpy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-amplpy"
+ "name": "amplpy",
+ "package": "amplpy",
+ "version": "1.0.0",
+ "title": "مكتبة amplpy للغة APL",
+ "description": "التعامل مع AMPL بأسماء عربية: جلسات الحل، وتحويلها إلى AMPLS، وإغلاقها.",
+ "entry": "amplpy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "amplpy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "amplpy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-amplpy"
 }
